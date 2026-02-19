@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Springfield International School</title>
+  <!-- Google Fonts & Font Awesome (icons only, no framework) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="#home">SIS</a>
+      </div>
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#academics" class="nav-link">Academics</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#admissions" class="nav-link">Admissions</a></li>
+          <li><a href="#contact" class="nav-link">Dipta</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Springfield International School</h1>
+        <p class="tagline">Empowering Young Minds for a Brighter Future</p>
+        <p class="welcome-msg">Welcome to a place where curiosity meets excellence. We nurture lifelong learners in a safe, innovative environment.</p>
+        <a href="#admissions" class="cta-btn">Apply Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <!-- ABOUT Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Us</h2>
+        <div class="about-grid">
+          <div class="history">
+            <h3>Our History</h3>
+            <p>Founded in 1985, Springfield International School began with 120 students and a vision to provide holistic education. Over three decades, we have grown into a vibrant community of 1200+ learners, known for academic rigor and character building.</p>
+          </div>
+          <div class="mission-vision">
+            <div class="mission">
+              <h3>Mission</h3>
+              <p>To inspire students to think critically, act compassionately, and lead confidently in a global society.</p>
+            </div>
+            <div class="vision">
+              <h3>Vision</h3>
+              <p>Creating future-ready citizens who embrace curiosity, integrity, and respect for all.</p>
+            </div>
+          </div>
+          <div class="principal-message">
+            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Principal Mrs. Sarah Chen">
+            <div class="message-text">
+              <h3>Principal's Message</h3>
+              <p>"At Springfield, every child is unique. We blend tradition with innovation to ensure students discover their passions. I invite you to join our family." — Mrs. Sarah Chen</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACADEMICS Section -->
+    <section id="academics" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Academics</h2>
+        <div class="class-levels">
+          <div class="level-card">
+            <h3>Primary (Grades 1-5)</h3>
+            <p>Foundational literacy, numeracy, and experiential learning through activities.</p>
+          </div>
+          <div class="level-card">
+            <h3>Secondary (Grades 6-10)</h3>
+            <p>Subject depth, critical thinking, and preparation for board examinations.</p>
+          </div>
+          <div class="level-card">
+            <h3>Higher Secondary (11-12)</h3>
+            <p>Science, Commerce, and Humanities streams with career counseling.</p>
+          </div>
+        </div>
+        <div class="subjects-facilities">
+          <div class="subjects">
+            <h3>Subjects Offered</h3>
+            <ul>
+              <li>Mathematics</li>
+              <li>Physics, Chemistry, Biology</li>
+              <li>English, Literature</li>
+              <li>History, Geography, Civics</li>
+              <li>Computer Science, AI</li>
+              <li>Economics, Business Studies</li>
+              <li>Art, Physical Education</li>
+            </ul>
+          </div>
+          <div class="facilities">
+            <h3>Facilities</h3>
+            <ul class="facility-grid">
+              <li><i class="fas fa-flask"></i> Science Labs</li>
+              <li><i class="fas fa-book"></i> Library</li>
+              <li><i class="fas fa-laptop"></i> Computer Labs</li>
+              <li><i class="fas fa-futbol"></i> Sports Ground</li>
+              <li><i class="fas fa-paint-brush"></i> Art Studio</li>
+              <li><i class="fas fa-music"></i> Music Room</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY Section -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Gallery images will be populated via JS, but we create static ones for simplicity -->
+          <div class="gallery-item" data-full="https://picsum.photos/id/101/600/400">
+            <img src="https://picsum.photos/id/101/300/200" alt="Gallery 1">
+          </div>
+          <div class="gallery-item" data-full="https://picsum.photos/id/102/600/400">
+            <img src="https://picsum.photos/id/102/300/200" alt="Gallery 2">
+          </div>
+          <div class="gallery-item" data-full="https://picsum.photos/id/103/600/400">
+            <img src="https://picsum.photos/id/103/300/200" alt="Gallery 3">
+          </div>
+          <div class="gallery-item" data-full="https://picsum.photos/id/104/600/400">
+            <img src="https://picsum.photos/id/104/300/200" alt="Gallery 4">
+          </div>
+          <div class="gallery-item" data-full="https://picsum.photos/id/106/600/400">
+            <img src="https://picsum.photos/id/106/300/200" alt="Gallery 5">
+          </div>
+          <div class="gallery-item" data-full="https://picsum.photos/id/108/600/400">
+            <img src="https://picsum.photos/id/108/300/200" alt="Gallery 6">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADMISSIONS Section -->
+    <section id="admissions" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Admissions</h2>
+        <div class="admissions-info">
+          <p><strong>2025-26 admissions open</strong> for grades PreKG to 12. Online registration begins 1st March.</p>
+          <ul>
+            <li>Age criteria as per government norms</li>
+            <li>Interaction / assessment for all applicants</li>
+            <li>Priority to siblings and alumni children</li>
+          </ul>
+          <button class="download-btn" id="prospectusBtn"><i class="fas fa-download"></i> Download Prospectus</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-grid">
+          <div class="contact-form">
+            <form id="contactForm">
+              <input type="text" placeholder="Your Name" required>
+              <input type="email" placeholder="Email Address" required>
+              <textarea rows="5" placeholder="Your Message" required></textarea>
+              <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+          </div>
+          <div class="contact-details">
+            <div class="map">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.142293842014!2d-73.98531968458426!3d40.75893497932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="address">
+              <p><i class="fas fa-map-marker-alt"></i> 123 Education Avenue, Springfield, NY 12345</p>
+              <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+              <p><i class="fas fa-envelope"></i> admissions@springfield.edu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Social Icons -->
+  <footer class="footer">
+    <div class="container">
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <p>&copy; 2025 Springfield International School. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Modal for Gallery -->
+  <div id="imageModal" class="modal">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modalImage" alt="Expanded view">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
